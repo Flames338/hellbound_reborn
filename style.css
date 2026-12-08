@@ -48,7 +48,7 @@ a{color:var(--ember)}
   /* Difuminado estático de los bordes: no toca el centro del logo */
   -webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);
   mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)}
-.home-text h1{margin:0;padding-top:52px;font:clamp(2.6rem,5.4vw,4.6rem)/1 var(--display);color:var(--bone);
+.home-text h1{margin:0;padding-top:0;font:clamp(2.6rem,5.4vw,4.6rem)/1 var(--display);color:var(--bone);
   text-shadow:0 2px 0 #000,0 0 24px rgba(179,18,28,.7);
   background:none}
 .synopsis{max-width:34rem;margin:1.4rem 0 2rem;font-size:1.2rem;line-height:1.75;padding-top:1.4rem;
@@ -120,7 +120,7 @@ a{color:var(--ember)}
   .edge{height:28px}.edge::after{background-size:84px 28px}
   .home{grid-template-columns:1fr;gap:.5rem;min-height:auto;padding:.5rem 6vw 2.5rem;text-align:center}
   .logo-wrap{width:min(94vw,26rem);margin:0 auto}
-  .home-text h1{background-position:center top;padding-top:50px}
+  .home-text h1{padding-top:0}
   .synopsis{margin:1.2rem auto 1.6rem;background-position:center top;font-size:1.12rem}
   .menu{flex-direction:column;align-items:stretch;max-width:22rem;margin:0 auto}
   .btn{min-height:3.2rem}
