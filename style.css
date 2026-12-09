@@ -149,6 +149,68 @@ margin:1.4rem 0 2rem;font-size:1.2rem;line-height:1.75;padding-top:1.4rem;
   padding-top:1.4rem;
   background:url("assets/decorations/chain.svg") repeat-x center top/48px 20px;
 }
+
+
+/* ===== Corrección de la versión móvil ===== */
+@media (max-width:820px){
+
+  .home{
+    width:100%;
+    grid-template-columns:minmax(0,1fr);
+    padding:1rem 5vw 2.5rem;
+    gap:1rem;
+    text-align:center;
+  }
+
+  .logo-wrap{
+    width:min(100%,26rem);
+    min-width:0;
+    margin:0 auto;
+  }
+
+  .home-text{
+    width:100%;
+    min-width:0;
+    margin:0 auto;
+    text-align:center;
+  }
+
+  .home-text h1,
+  #home-title{
+    display:block;
+    width:fit-content;
+    max-width:100%;
+    margin:0 auto;
+    padding:5px 8px;
+    font-size:clamp(1.6rem,8vw,2.6rem);
+    white-space:normal;
+    text-align:center;
+    outline:none;
+  }
+
+  .synopsis{
+    width:100%;
+    max-width:100%;
+    margin:1.2rem auto 1.6rem;
+    padding-top:1.8rem;
+    text-align:center;
+    background-position:center top;
+    background-size:48px 20px;
+    background-repeat:round no-repeat;
+  }
+
+  .menu{
+    width:100%;
+    max-width:22rem;
+    margin:0 auto;
+    align-items:stretch;
+  }
+
+  .menu .btn{
+    width:100%;
+  }
+}
+
 @media (prefers-reduced-motion:reduce){
   .glow{animation:none}#embers{display:none}.btn,.char img{transition:none}
 }
