@@ -1,0 +1,40 @@
+{
+  "characters": [
+    {
+      "id": "flame",
+      "name": "Flame",
+      "image": "assets/characters/flame.png",
+      "title": "El pecado del orgullo",
+      "category": "Orgullo",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Orgullo",
+      "provisional": true
+    },
+    {
+      "id": "oliver",
+      "name": "Oliver",
+      "image": "assets/characters/oliver.png",
+      "title": "Hermano de Flame",
+      "category": "Orgullo",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Orgullo",
+      "provisional": true
+    },
+    {
+      "id": "denna",
+      "name": "Denna",
+      "image": "assets/characters/denna.png",
+      "title": "Hermana de Flame",
+      "category": "Orgullo",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Orgullo",
+      "provisional": true
+    }
+  ]
+}
