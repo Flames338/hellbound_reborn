@@ -48,9 +48,18 @@ a{color:var(--ember)}
   /* Difuminado estático de los bordes: no toca el centro del logo */
   -webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);
   mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)}
-.home-text h1{margin:0;padding-top:0;font:clamp(2.6rem,5.4vw,4.6rem)/1 var(--display);color:var(--bone);
+.home-text h1{
+  margin:0 auto;
+  padding:0;
+  width:fit-content;
+  max-width:100%;
+  text-align:center;
+  outline-offset:3px;
+  font:clamp(2.6rem,5.4vw,4.6rem)/1 var(--display);
+  color:var(--bone);
   text-shadow:0 2px 0 #000,0 0 24px rgba(179,18,28,.7);
-  background:none}
+  background:none;
+}
 .synopsis{max-width:34rem;margin:1.4rem 0 2rem;font-size:1.2rem;line-height:1.75;padding-top:1.4rem;
   background:url(assets/decorations/chain.svg) repeat-x top left/48px 20px}
 .menu{display:flex;flex-wrap:wrap;gap:1rem}
