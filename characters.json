@@ -13,30 +13,8 @@
       "provisional": true
     },
     {
-      "id": "oliver",
-      "name": "Oliver",
-      "image": "assets/characters/oliver.png",
-      "title": "Hermano de Flame",
-      "category": "",
-      "description": "",
-      "abilities": [],
-      "affiliation": "",
-      "ring": "Orgullo",
-      "provisional": true
-    },
-    {
-      "id": "denna",
-      "name": "Denna",
-      "image": "assets/characters/denna.png",
-      "title": "Hermana de Flame",
-      "category": "",
-      "description": "",
-      "abilities": [],
-      "affiliation": "",
-      "ring": "Orgullo",
-      "provisional": true
-    },
-    {
+     
+  
       "id": "kaz",
       "name": "Kaz",
       "image": "assets/characters/kaz.png",
