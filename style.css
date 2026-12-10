@@ -211,6 +211,11 @@ margin:1.4rem 0 2rem;font-size:1.2rem;line-height:1.75;padding-top:1.4rem;
   }
 }
 
+.char img,
+.sheet .art img {
+  object-fit: cover !important;
+  object-position: center top !important;
+}
 @media (prefers-reduced-motion:reduce){
   .glow{animation:none}#embers{display:none}.btn,.char img{transition:none}
 }
