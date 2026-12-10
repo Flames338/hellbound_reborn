@@ -1,3 +1,4 @@
+
 {
   "characters": [
     {
@@ -17,11 +18,11 @@
       "name": "Oliver",
       "image": "assets/characters/oliver.png",
       "title": "Hermano de Flame",
-      "category": "Familia",
+      "category": "",
       "description": "",
       "abilities": [],
       "affiliation": "",
-      "ring": "",
+      "ring": "Orgullo",
       "provisional": true
     },
     {
@@ -29,11 +30,107 @@
       "name": "Denna",
       "image": "assets/characters/denna.png",
       "title": "Hermana de Flame",
-      "category": "Familia",
+      "category": "",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Orgullo",
+      "provisional": true
+    },
+    {
+      "id": "kaz",
+      "name": "Kaz",
+      "image": "assets/characters/kaz.png",
+      "title": "",
+      "category": "",
       "description": "",
       "abilities": [],
       "affiliation": "",
       "ring": "",
+      "provisional": true
+    },
+    {
+      "id": "raze",
+      "name": "Raze",
+      "image": "assets/characters/raze.png",
+      "title": "El pecado de la ira",
+      "category": "Pecado capital",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Ira",
+      "provisional": true
+    },
+    {
+      "id": "phantom",
+      "name": "Phantom",
+      "image": "assets/characters/phantom.png",
+      "title": "",
+      "category": "",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Envidia",
+      "provisional": true
+    },
+    {
+      "id": "the-shadow",
+      "name": "The Shadow",
+      "image": "assets/characters/the-shadow.png",
+      "title": "",
+      "category": "",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Otros",
+      "provisional": true
+    },
+    {
+      "id": "rune",
+      "name": "Rune",
+      "image": "assets/characters/rune.png",
+      "title": "",
+      "category": "",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Gula",
+      "provisional": true
+    },
+    {
+      "id": "adelia",
+      "name": "Adelia",
+      "image": "assets/characters/adelia.png",
+      "title": "",
+      "category": "",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Pereza",
+      "provisional": true
+    },
+    {
+      "id": "wrasstion",
+      "name": "Wrasstion",
+      "image": "assets/characters/wrasstion.png",
+      "title": "",
+      "category": "",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Otros",
+      "provisional": true
+    },
+    {
+      "id": "selah",
+      "name": "Selah",
+      "image": "assets/characters/selah.png",
+      "title": "El pecado de la envidia",
+      "category": "Pecado capital",
+      "description": "",
+      "abilities": [],
+      "affiliation": "",
+      "ring": "Envidia",
       "provisional": true
     }
   ]
