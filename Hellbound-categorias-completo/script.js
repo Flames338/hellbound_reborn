@@ -163,7 +163,7 @@
   const filter = { q: '', cat: '' };
   const rings = ['Orgullo', 'Ira', 'Envidia', 'Avaricia', 'Pereza', 'Lujuria', 'Gula'];
   // Imágenes oficiales proporcionadas por el autor, sin reinterpretarlas.
-  const symbolFiles = Object.fromEntries(rings.map(r => [r, 'assets/symbols/' + norm(r) + '.png']));
+const symbolFiles = Object.fromEntries(rings.map(r => [r, 'Hellbound-categorias-completo/assets/symbols/' + norm(r) + '.png']));
   function characterRing(c) {
     const value = norm(c.ring).trim();
     return rings.find(r => [norm(r), 'anillo de ' + norm(r), 'anillo del ' + norm(r), 'anillo de la ' + norm(r)].includes(value)) || 'Otros';
