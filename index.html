@@ -272,7 +272,18 @@
     const arrow = (label, dir) => {
       const b = h('button','btn small',dir < 0 ? '❮' : '❯'); b.type='button';
       b.setAttribute('aria-label',label); b.setAttribute('aria-controls',track.id);
-      b.style.cssText='width:100%;min-width:0;padding:.25rem;min-height:2.8rem;margin-bottom:7px';
+    if (cat === capital) {
+  b.style.color = '#ffda83';
+  b.style.fontWeight = 'bold';
+  b.style.textShadow = '0 0 10px #b88624';
+  b.style.setProperty('--blood', '#b88a35');
+  b.style.setProperty('--ember', '#ffda83');
+
+  slot.textContent = '♛';
+  slot.style.color = '#eac36b';
+  slot.style.fontSize = '3.5rem';
+  slot.style.textShadow = '0 0 12px #b88624';
+}
       b.onclick=()=>track.scrollBy({left:dir*Math.max(100,track.clientWidth*.8),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
       return b;
     };
